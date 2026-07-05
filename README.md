@@ -855,5 +855,4 @@ curl http://localhost:3000/api/metrics
 ## License
 
 MIT — see `package.json`.
-#   a i - s u p p o r t - t i c k e t - a u t o m a t i o n  
- 
+#
